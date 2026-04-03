@@ -1,0 +1,185 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body
+{
+    background-color: black;
+    color:white;
+}
+.maintitle
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:35px;
+    text-align: center;
+    background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(0, 212, 255, 1) 26%, rgba(7, 59, 154, 1) 33%, rgba(9, 9, 121, 1) 35%, rgba(37, 8, 107, 1) 41%, rgba(255, 0, 0, 1) 92%);
+background-clip: text;
+color: transparent;
+cursor: pointer;
+box-shadow: 2px 2px 10px rgba(100, 20,200,255);
+}
+.maintitle:hover
+{
+    color: violet;
+    transition: all 1s;
+    
+}
+.instagramimage:hover
+{
+  transform: rotate(90deg);  
+    transition: all 1s;
+  
+}
+.githubimage:hover
+{
+  transform:rotate(90deg);  
+    transition: all 1s;
+  
+}
+.linkedinimage:hover
+{
+  transform:rotate(90deg);  
+    transition: all 1s;
+  
+}
+.navlist
+{
+    list-style: none;
+    cursor: pointer;
+}
+.navtext
+{
+    text-decoration: none;
+    color: #000;
+    font-size: 15px;
+   font-family: "Arimo", sans-serif;
+  font-optical-sizing: auto;
+  cursor: pointer;
+ 
+}
+nav
+{
+  border:3px solid rgb(64, 210, 247);
+  width: 700px;
+  border-radius: 40px;
+  background-color:#78D0FF;
+  text-color:yellow;
+  margin:  10px auto;
+  cursor: pointer;
+}
+.navlist
+{
+    display:inline;
+    padding:20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 25px;
+    cursor: pointer;
+}
+.video
+{
+    width:100%;
+    cursor: pointer;
+}
+.parainfo
+{
+    text-align: center;
+    font: size 20px;;
+}
+.about
+{
+   font-family: Arial, Helvetica, sans-serif;
+    font-size:25px;
+    background: #020024;
+background: linear-gradient(90deg, rgb(179, 92, 11) 0%, rgb(53, 4, 12) 26%, rgb(140, 151, 170) 33%, rgba(9, 9, 121, 1) 35%, rgb(107, 48, 8) 41%, rgba(255, 0, 0, 1) 92%);
+background-clip: text;
+color: transparent;
+
+}
+.github
+{
+    text-decoration:none;
+    background-color:white;
+    font-size: 15px;
+    font-family: monospace;
+    padding:2px;
+    border: #000;
+   
+}
+.aboutsc
+{
+  border:3px solid rgb(118, 214, 238);
+  width:auto;
+  border-radius: 10px;
+  margin:  15px auto;
+  background: #020024;
+ background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+ padding: 20px;
+}
+.sk
+{
+ font-family: Arial, Helvetica, sans-serif;
+  font-size:25px;
+ background: #020024;
+background: linear-gradient(90deg, rgb(216, 135, 30) 0%, rgba(0, 212, 255, 1) 26%, rgba(7, 59, 154, 1) 33%, rgb(177, 58, 42) 35%, rgba(37, 8, 107, 1) 41%, rgba(255, 0, 0, 1) 92%);
+background-clip: text;
+color: transparent;
+
+}
+.skillsc
+{
+  border:3px solid rgb(118, 214, 238);
+  width: auto;
+  border-radius: 10px;
+  margin:  10px auto;
+  padding: 20px;
+   background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+ 
+}
+.sectext
+{
+    font-size: 15px;
+    font-family: monospace;
+}
+.learningsc
+{
+font-family: Arial, Helvetica, sans-serif;
+font-size:25px;
+ background: #020024;
+background: linear-gradient(90deg, rgb(184, 54, 114) 0%, rgb(61, 180, 204) 26%, rgb(19, 74, 177) 33%, rgb(221, 53, 185) 35%, rgba(37, 8, 107, 1) 41%, rgba(255, 0, 0, 1) 92%);
+background-clip: text;
+color: transparent;
+
+
+}
+.techsec
+{
+font-family: Arial, Helvetica, sans-serif;
+font-size:25px;
+ background: #020024;
+background: linear-gradient(90deg, rgb(81, 122, 15) 0%, rgb(5, 66, 78) 26%, rgb(23, 90, 216) 33%, rgba(9, 9, 121, 1) 35%, rgb(219, 160, 200) 41%, rgba(255, 0, 0, 1) 92%);
+background-clip: text;
+color: transparent;
+}
+.projectsec
+{
+font-family: Arial, Helvetica, sans-serif;
+font-size:25px;
+ background: #020024;
+background: linear-gradient(90deg, rgb(138, 9, 69) 0%, rgb(5, 66, 78) 26%, rgb(19, 74, 177) 33%, rgba(9, 9, 121, 1) 35%, rgba(37, 8, 107, 1) 41%, rgba(255, 0, 0, 1) 92%);
+background-clip: text;
+color: transparent;
+}
+.contactsec
+{
+font-family: Arial, Helvetica, sans-serif;
+font-size:25px;
+ background: #020024;
+background: linear-gradient(90deg, rgb(115, 49, 238) 0%, rgb(64, 200, 228) 26%, rgb(74, 119, 202) 33%, rgb(25, 25, 231) 35%, rgba(37, 8, 107, 1) 41%, rgb(109, 12, 12) 92%);
+background-clip: text;
+color: transparent;
+}
